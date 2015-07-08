@@ -12,3 +12,12 @@ reyamagu$ diskutil list
    0:     FDisk_partition_scheme                        *30.9 GB    disk2
    1:             Windows_FAT_32 NO NAME                 30.9 GB    disk2s1
 ```
+
+なんか変わってない気がする・・・
+```
+reyamagu$ diskutil list
+/dev/disk2
+   #:                       TYPE NAME                    SIZE       IDENTIFIER
+   0:     FDisk_partition_scheme                        *30.9 GB    disk2
+   1:             Windows_FAT_32 RASP                    30.9 GB    disk2s1
+```
