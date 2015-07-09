@@ -13,7 +13,7 @@ reyamagu$ diskutil list
    1:             Windows_FAT_32 NO NAME                 30.9 GB    disk2s1
 ```
 
-なんか変わってない気がする・・・
+実行後もう一度確認。なんか変わってない気がする・・・
 ```
 reyamagu$ diskutil list
 /dev/disk2
@@ -21,3 +21,17 @@ reyamagu$ diskutil list
    0:     FDisk_partition_scheme                        *30.9 GB    disk2
    1:             Windows_FAT_32 RASP                    30.9 GB    disk2s1
 ```
+
+ということで、そのまま進める。
+[NOOBS](https://www.raspberrypi.org/downloads/)をzip形式でDLしてくる。
+↓作業時のバージョン
+```
+NOOBS
+Offline and network install
+Version:1.4.1
+Release date:2015-05-11
+```
+
+ZIPを解凍して、できたフォルダーの中身をSDカードに移す。
+
+あとはRaspberry piに挿してRaspberry pi側で作業する。
